@@ -2,11 +2,11 @@
 
 Name:		sauerbraten
 Version:	2020_12_29
-Release:	1
+Release:	2
 Summary:	A multi-player/single-player first person shooter
 Group:		Games/Arcade
 License:	ZLIB license, BSD
-URL:		https://www.sauerbraten.org/
+URL:		http://sauerbraten.org/
 Source0:	https://sourceforge.net/projects/sauerbraten/files/sauerbraten/%{version}/%{name}_%{version}_linux.tar.bz2
 Source1:	%{name}.png
 

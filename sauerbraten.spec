@@ -19,6 +19,7 @@ BuildRequires:	pkgconfig(SDL2_image)
 BuildRequires:	pkgconfig(SDL2_mixer)
 BuildRequires:	pkgconfig(zlib)
 BuildRequires:	pkgconfig(libenet) >= 1.3.5
+BuildRequires:	make
 Requires:	%{name}-data = %{EVRD}
 
 %description
